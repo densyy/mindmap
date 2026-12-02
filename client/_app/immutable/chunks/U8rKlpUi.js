@@ -1,1 +1,0 @@
-function e(e,t){e.target===e.currentTarget&&t()}export{e as t};
