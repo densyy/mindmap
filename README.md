@@ -1,4 +1,4 @@
-# 🧠 MindMap
+# <img src="docs/images/favicon.svg" alt="Logo MindMap" width="32" /> 🧠 MindMap
 
 **Suas ideias, organizadas em mapas que fazem sentido.**
 
@@ -8,6 +8,12 @@ Um app de mapas mentais que vive no seu navegador. Rápido, privado e sem cadast
 ![SvelteKit](https://img.shields.io/badge/SvelteKit-3-red?style=flat-square&logo=svelte)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-blue?style=flat-square&logo=tailwindcss)
 ![100% local](https://img.shields.io/badge/dados-100%25%20locais-green?style=flat-square)
+
+🔗 Acesse: https://mindmap.densyy.com
+
+![Fluxo de um mapa no MindMap](docs/images/map-demo.png)
+
+*Da ideia solta à ação: cada bloco tem um lugar — e você enxerga o todo em segundos.*
 
 ## Organização que faz sentido
 
