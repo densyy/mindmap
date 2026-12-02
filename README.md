@@ -4,6 +4,8 @@
 
 Um app de mapas mentais que vive no seu navegador. Rápido, privado e sem cadastro — porque suas ideias não precisam de uma conta na nuvem.
 
+![Editor de mapa mental no canvas — visão principal](docs/images/map-demo.png)
+
 ![Tela inicial do MindMap com pastas de mapas](docs/images/home.png)
 
 ![Svelte](https://img.shields.io/badge/Svelte-5-orange?style=flat-square&logo=svelte)
@@ -40,15 +42,15 @@ Nada de documento gigante e linear. Cada ideia tem um lugar — e você enxerga 
 
 ### Dentro da pasta
 
-![Mapas dentro de uma pasta](docs/images/folder.png)
+Os mapas ficam agrupados por pasta, com criação via **Novo mapa** e reordenação por arrastar e soltar.
 
 ### Favoritos
 
-![Tela de favoritos](docs/images/favorites.png)
+Os mapas marcados com estrela ficam reunidos na tela de favoritos, com busca global no topo.
 
 ### Lixeira
 
-![Tela da lixeira](docs/images/trash.png)
+Os itens excluídos aguardam na lixeira, com confirmação antes do esvaziamento definitivo.
 
 ### Configurações
 
