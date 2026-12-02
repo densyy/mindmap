@@ -1,4 +1,4 @@
-# <img src="docs/images/favicon.svg" alt="Logo MindMap" width="32" /> 🧠 MindMap
+# <img src="docs/images/favicon.svg" alt="Logo MindMap" width="32" /> MindMap
 
 **Suas ideias, organizadas em mapas que fazem sentido.**
 
@@ -83,7 +83,3 @@ Abra **Configurações**. Existem três caminhos:
 ## Tecnologia
 
 Feito com **Svelte 5 + SvelteKit**, **Tailwind CSS 4**, **canvas @xyflow/svelte** com layouts **dagre**, ícones **Lucide** e validação **zod**. Site 100% estático, sem backend. Gerenciado com **bun** (`bun run dev`, `bun run build`, `bun run preview`, `bun run check`, `bun run lint`).
-
-## Status
-
-Versão **1.0.0**. Este repositório contém o build publicado (`.nojekyll`, `client/`, `server/`, `docs/images/`). Sem commits de código aqui: o código-fonte vive em outro lugar.
