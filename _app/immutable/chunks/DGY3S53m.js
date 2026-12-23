@@ -1,0 +1,1 @@
+function e(e){return typeof HTMLTextAreaElement<`u`&&e instanceof HTMLTextAreaElement||typeof HTMLInputElement<`u`&&e instanceof HTMLInputElement||e instanceof HTMLElement&&(e.isContentEditable||e.closest?.(`input, textarea, select, [contenteditable='true']`)!==null)}export{e as t};
